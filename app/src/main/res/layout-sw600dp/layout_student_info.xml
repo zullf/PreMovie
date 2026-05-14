@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="500dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@drawable/bg_bottom_sheet_tablet"
+    android:padding="40dp">
+
+    <View
+        android:id="@+id/drag_handle"
+        android:layout_width="48dp"
+        android:layout_height="4dp"
+        android:background="@color/text_secondary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_bs_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Informasi Mahasiswa"
+        android:textColor="@color/accent_red"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/drag_handle" />
+
+    <View
+        android:id="@+id/bs_divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/bg_main"
+        app:layout_constraintTop_toBottomOf="@+id/tv_bs_title" />
+
+    <!-- Row Nama -->
+    <TextView
+        android:id="@+id/tv_name_label"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Nama"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/bs_divider" />
+
+    <TextView
+        android:id="@+id/tv_name_colon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" :  "
+        android:textSize="18sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_name_label"
+        app:layout_constraintStart_toEndOf="@+id/tv_name_label" />
+
+    <TextView
+        android:id="@+id/tv_name_value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Zulfikar Hasan"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_name_label"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_name_colon" />
+
+    <!-- Row NIM -->
+    <TextView
+        android:id="@+id/tv_nim_label"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="NIM"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_name_value" />
+
+    <TextView
+        android:id="@+id/tv_nim_colon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" :  "
+        android:textSize="18sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_nim_label"
+        app:layout_constraintStart_toEndOf="@+id/tv_nim_label" />
+
+    <TextView
+        android:id="@+id/tv_nim_value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="2410501016"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_nim_label"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_nim_colon" />
+
+    <!-- Row Kelas -->
+    <TextView
+        android:id="@+id/tv_class_label"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"
+        android:text="Kelas"
+        android:textColor="@color/text_secondary"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_nim_value" />
+
+    <TextView
+        android:id="@+id/tv_class_colon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" :  "
+        android:textSize="18sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_class_label"
+        app:layout_constraintStart_toEndOf="@+id/tv_class_label" />
+
+    <TextView
+        android:id="@+id/tv_class_value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="A"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_class_label"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tv_class_colon" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
