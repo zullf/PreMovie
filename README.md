@@ -41,21 +41,6 @@ implementation 'com.github.chrisbanes:PhotoView:2.3.0'
 
 ---
 
-## Struktur Project
-
-```bash
-PreMovie/
-├── activities/
-├── adapters/
-├── models/
-├── services/
-├── fragments/
-├── resources/
-└── utils/
-```
-
----
-
 ## Fungsionalitas Utama
 
 ### Music Playback Service
